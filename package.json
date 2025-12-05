@@ -1,5 +1,5 @@
 {
-  "name": "telegram-mcp-server",
+  "name": "@iflow-mcp/telegram-mcp-server",
   "version": "0.3.0",
   "description": "MCP server for scraping Telegram public channels and groups",
   "main": "dist/index.js",
